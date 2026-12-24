@@ -1,0 +1,7 @@
+{
+  "data/frozen/test.gold.jsonl": "951983282f91d18f6ca1734b0121d24d5d718b06c674ce8137043252f0b67002",
+  "runs/test/direct.jsonl": "71b2bedfd27514dbbedd0d98e683190fb715683ba5a159f864898509724eda03",
+  "runs/test/bm25.jsonl": "ac8a4727beb4f06e8bc12ebaa54160a72c024a31cf6a147001ac9ae4bf033340",
+  "runs/test/dense.jsonl": "7286464275e3b5dc2668d43f823874ca6414f1d011dec36b2a0eee6f93bf4d45",
+  "runs/test/hybrid.jsonl": "e5084f06c4c62eab4bfe0af469f291a349b99c588ee0877ff71d60276abc20b0"
+}

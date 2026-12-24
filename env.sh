@@ -1,0 +1,7 @@
+PROJECT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export XDG_CACHE_HOME="$PROJECT_DIR/.cache" HF_HOME="$PROJECT_DIR/.cache/hf" HF_HUB_CACHE="$PROJECT_DIR/.cache/hf/hub"
+export TMPDIR="$PROJECT_DIR/.cache/tmp" PIP_CACHE_DIR="$PROJECT_DIR/.cache/pip"
+export MPLCONFIGDIR="$PROJECT_DIR/.cache/mpl" PLAYWRIGHT_BROWSERS_PATH="$PROJECT_DIR/.cache/playwright"
+export PYTHONNOUSERSITE=1 PIP_CONFIG_FILE=/dev/null HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false
+unset PIP_EXTRA_INDEX_URL
+export PATH="$PROJECT_DIR/.venv/bin:$PATH"

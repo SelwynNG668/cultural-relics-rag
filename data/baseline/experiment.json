@@ -1,0 +1,14 @@
+{
+  "k": 8,
+  "evidence_token_budget": 2048,
+  "max_input_tokens": 3840,
+  "max_new_tokens": 256,
+  "rrf_constant": 60,
+  "candidates": 50,
+  "scope": "main",
+  "decode": "greedy",
+  "think": false,
+  "generator": "Qwen/Qwen3-8B",
+  "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "frozen_data_manifest": "5f06594a6ab206f2f8714560955a8a0028f21da6c8dadc949ee59a59461f5baa"
+}

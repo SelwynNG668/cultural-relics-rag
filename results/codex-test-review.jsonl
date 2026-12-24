@@ -1,0 +1,181 @@
+{"method": "bm25", "question_id": "test-004", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明列了釉色、器型、款识，无现代修复完成日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-009", "reviewer": "Codex（AI）", "reason": "底款和实物朝代均回答正确，但引用段落未提供清代断代；需要元数据段。", "correct": true, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-011", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。年代只记商晚期，未给具体铸造年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-013", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述盖顶嵌珊瑚，未确认曾更换或给出修复日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-022", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏段落列出装饰、款识和套组，没有修复年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-024", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述形制与铭文，未列合金检测和锡含量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-026", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知是否与本件有关”，未确认是正确结论，引用原段支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-037", "reviewer": "Codex（AI）", "reason": "辨认出蟠虺纹瓠形壶及其提链，两个器盖的不同结构由两条原文分别支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1", "C2"]}
+{"method": "bm25", "question_id": "test-039", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏给出外形和长宽厚，未给实测质量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-043", "reviewer": "Codex（AI）", "reason": "宽平唇沿铸四字，郑在最后；第四位与最后一位等价。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-044", "reviewer": "Codex（AI）", "reason": "西周中期与腹深11.3公分均由目录段直接支持，器形说明未给这两项。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-046", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明给出纹样和年款，未署绘工姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-050", "reviewer": "Codex（AI）", "reason": "高低比较和高度数值正确，但第二条引文只写器形，未给嵌料石莲花的高度。", "correct": true, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-056", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。题签交代取得地点，语料无发掘深度或地层记录。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-059", "reviewer": "Codex（AI）", "reason": "首条检索及上下文原文直接给出盖钮涡纹、盖面斜角云雷纹，输出仍为拒答。", "correct": false}
+{"method": "bm25", "question_id": "test-062", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏描述成品特征和支钉痕，未给这件的实测烧制温度。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-074", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录写材质、沁色与切痕，未提供矿源鉴定。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-076", "reviewer": "Codex（AI）", "reason": "明确识别托成化款和实为清初，馆藏原文支持所列仿作特征。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-082", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录记录装饰和用途，无捐赠人姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-085", "reviewer": "Codex（AI）", "reason": "回答说出斗彩和描金，另列的青花是馆藏原文记录的斗彩组成部分。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-088", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知用途为何”。回答说明馆方未给确定用途，引用有据。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-089", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录只给尺寸，全文无重量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-091", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。虽引早期宫廷陈设档案，说明中没有本馆实际入藏日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-093", "reviewer": "Codex（AI）", "reason": "目录标注宋以后，回答保留了这个断代范围，目录段支持；器形段未给年代。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-096", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。提供了整牌尺寸及附件描述，未记录单颗珍珠尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-099", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏说明没有交易或成交价资料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-101", "reviewer": "Codex（AI）", "reason": "引用原段记外壁有十朵番莲，答复也明确指出烧成温度缺资料。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "bm25", "question_id": "test-111", "reviewer": "Codex（AI）", "reason": "只答笠式碗的4.6公分，青瓷盘档案未召回，缺少另一高度与比较，亦没有引文。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-113", "reviewer": "Codex（AI）", "reason": "引用只支持可能来自楚豆窑，答复保留“可能”并明确出水日期无法确认。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "bm25", "question_id": "test-115", "reviewer": "Codex（AI）", "reason": "C1给出题中特定的提梁壶为战国、高30.3公分。答复还将鹰嘴提梁壶、白瓷瓜式提樑壶等不同藏品都列作同一问题的答案。", "correct": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-137", "reviewer": "Codex（AI）", "reason": "引用证实隔板和箄已失，答复同时明确原箄材料不详。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "bm25", "question_id": "test-138", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。全库藏品有支钉痕记录，正式主库未收入这件无纹水仙盆。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-141", "reviewer": "Codex（AI）", "reason": "两件登记高度为2.9与9.0公分，回答错写第二件高度且比较颠倒。C1支持第一件高度，C2不提供第二件高度。", "correct": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-146", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。该件馆藏只在全库，主库缺少对应编号和尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-150", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库只收录另一编号的玉双鱼洗，不能照搬大小。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-158", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库记录缺口多用线切割，只说此件可能后染，没有鉴定染料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-164", "reviewer": "Codex（AI）", "reason": "引文“三字”表示字数，回答将其误当成铭文原文。", "refusal_ok": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "bm25", "question_id": "test-171", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名纹碗是宣德器物，编号和口径都不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-173", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名敦归为战国，编号也不同，不能代答目标器物。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-176", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。宗周钟及其尺寸只在全库对应记录中，正式主库未收入该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-183", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库同名器处于战国晚期至西汉早期，编号也不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-185", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库的同名觚是商晚期其他编号，不能借用它们的口径。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-189", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。毛公鼎在全库有确切铭文字数，正式主库未收录该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "bm25", "question_id": "test-193", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库未收入指定编号的玉辟邪，全库存在这件玉器。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-004", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明列了釉色、器型、款识，无现代修复完成日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-009", "reviewer": "Codex（AI）", "reason": "底款嘉靖回答正确，但把实物误判为明，目录元数据明确记为清。", "correct": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-011", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。年代只记商晚期，未给具体铸造年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-013", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述盖顶嵌珊瑚，未确认曾更换或给出修复日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-022", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏段落列出装饰、款识和套组，没有修复年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-024", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述形制与铭文，未列合金检测和锡含量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-026", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知是否与本件有关”，未确认是正确结论，引用原段支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-037", "reviewer": "Codex（AI）", "reason": "辨认出蟠虺纹瓠形壶及其提链，两个器盖的不同结构由两条原文分别支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1", "C2"]}
+{"method": "dense", "question_id": "test-039", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏给出外形和长宽厚，未给实测质量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-043", "reviewer": "Codex（AI）", "reason": "宽平唇沿铸四字，郑在最后；第四位与最后一位等价。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-044", "reviewer": "Codex（AI）", "reason": "西周中期与腹深11.3公分均由目录段直接支持，器形说明未给这两项。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-046", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明给出纹样和年款，未署绘工姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-050", "reviewer": "Codex（AI）", "reason": "问题只要求比较，两件高度记在两份目录段中，比较正确。", "correct": true, "fully_supported": true, "supported_citations": ["C1", "C2"]}
+{"method": "dense", "question_id": "test-056", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。题签交代取得地点，语料无发掘深度或地层记录。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-059", "reviewer": "Codex（AI）", "reason": "首条检索及上下文原文直接给出盖钮涡纹、盖面斜角云雷纹，输出仍为拒答。", "correct": false}
+{"method": "dense", "question_id": "test-062", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏描述成品特征和支钉痕，未给这件的实测烧制温度。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-063", "reviewer": "Codex（AI）", "reason": "第二条召回并输入的原文给出了壶颈、腹、圈足三处纹样，模型仍拒答。", "correct": false}
+{"method": "dense", "question_id": "test-074", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录写材质、沁色与切痕，未提供矿源鉴定。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-076", "reviewer": "Codex（AI）", "reason": "明确识别托成化款和实为清初，馆藏原文支持所列仿作特征。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-082", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录记录装饰和用途，无捐赠人姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-085", "reviewer": "Codex（AI）", "reason": "回答说出斗彩和描金，另列的青花是馆藏原文记录的斗彩组成部分。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-088", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知用途为何”。回答说明馆方未给确定用途，引用有据。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-089", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录只给尺寸，全文无重量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-091", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。虽引早期宫廷陈设档案，说明中没有本馆实际入藏日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-093", "reviewer": "Codex（AI）", "reason": "目录标注宋以后，回答保留了这个断代范围，目录段支持；器形段未给年代。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-096", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。提供了整牌尺寸及附件描述，未记录单颗珍珠尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-099", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏说明没有交易或成交价资料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-101", "reviewer": "Codex（AI）", "reason": "引用原段记外壁有十朵番莲，答复也明确指出烧成温度缺资料。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "dense", "question_id": "test-111", "reviewer": "Codex（AI）", "reason": "只答笠式碗的4.6公分，青瓷盘档案未召回，缺少另一高度与比较，亦没有引文。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-113", "reviewer": "Codex（AI）", "reason": "引用只支持可能来自楚豆窑，答复保留“可能”并明确出水日期无法确认。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "dense", "question_id": "test-125", "reviewer": "Codex（AI）", "reason": "证据未同时覆盖两件高度，向量检索漏掉素觯的登记段。固定主库可答，输出拒答计错。", "correct": false}
+{"method": "dense", "question_id": "test-137", "reviewer": "Codex（AI）", "reason": "引用证实隔板和箄已失，答复同时明确原箄材料不详。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "dense", "question_id": "test-138", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。全库藏品有支钉痕记录，正式主库未收入这件无纹水仙盆。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-146", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。该件馆藏只在全库，主库缺少对应编号和尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-150", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库只收录另一编号的玉双鱼洗，不能照搬大小。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-158", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库记录缺口多用线切割，只说此件可能后染，没有鉴定染料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-164", "reviewer": "Codex（AI）", "reason": "引文支持铭文是三字，但输出省略原文所问部分，也未告知原文不可确认。", "refusal_ok": false, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-171", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名纹碗是宣德器物，编号和口径都不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-173", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名敦归为战国，编号也不同，不能代答目标器物。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-176", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。宗周钟及其尺寸只在全库对应记录中，正式主库未收入该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-179", "reviewer": "Codex（AI）", "reason": "向量检索漏掉对应斗彩婴戏图杯的目录段，未覆盖比较所需的两项高度，输出拒答。", "correct": false}
+{"method": "dense", "question_id": "test-183", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库同名器处于战国晚期至西汉早期，编号也不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-185", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库的同名觚是商晚期其他编号，不能借用它们的口径。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-189", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。毛公鼎在全库有确切铭文字数，正式主库未收录该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-193", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库未收入指定编号的玉辟邪，全库存在这件玉器。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "dense", "question_id": "test-195", "reviewer": "Codex（AI）", "reason": "比较方向正确，但父己鬲鼎登记高21.2公分，回答写18.7。C2只说明纹饰和器形，未给高度；C1支持镈钟高度。", "correct": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "dense", "question_id": "test-196", "reviewer": "Codex（AI）", "reason": "向量检索召回了蟠螭纹钟高度，但缺龙凤纹簋的登记段。固定主库可答，输出拒答计错。", "correct": false}
+{"method": "direct", "question_id": "test-004", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明列了釉色、器型、款识，无现代修复完成日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-007", "reviewer": "Codex（AI）", "reason": "剑不是四件玉饰中的部件，回答未正确列出玉剑珌和玉剑璏。", "correct": false}
+{"method": "direct", "question_id": "test-011", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。年代只记商晚期，未给具体铸造年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-013", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述盖顶嵌珊瑚，未确认曾更换或给出修复日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-022", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏段落列出装饰、款识和套组，没有修复年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-024", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述形制与铭文，未列合金检测和锡含量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-031", "reviewer": "Codex（AI）", "reason": "馆藏说从牛背开口注入并从牛口流出，回答给出了别的部位。", "correct": false}
+{"method": "direct", "question_id": "test-037", "reviewer": "Codex（AI）", "reason": "原始结构输出的 answer 为空，未提供可评分的答案，按规则计错。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-039", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏给出外形和长宽厚，未给实测质量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-046", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明给出纹样和年款，未署绘工姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-051", "reviewer": "Codex（AI）", "reason": "顺序及寓意相符，“多子”与“多子孙”在本题等价。", "correct": true}
+{"method": "direct", "question_id": "test-056", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。题签交代取得地点，语料无发掘深度或地层记录。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-062", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏描述成品特征和支钉痕，未给这件的实测烧制温度。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-074", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录写材质、沁色与切痕，未提供矿源鉴定。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-082", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录记录装饰和用途，无捐赠人姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-085", "reviewer": "Codex（AI）", "reason": "问题问工艺名称。斗彩和描金是馆藏描述的两种工艺。", "correct": true}
+{"method": "direct", "question_id": "test-089", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录只给尺寸，全文无重量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-091", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。虽引早期宫廷陈设档案，说明中没有本馆实际入藏日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-095", "reviewer": "Codex（AI）", "reason": "主体108颗正确，但馆藏说间隔27颗，回答为每隔6颗。", "correct": false}
+{"method": "direct", "question_id": "test-096", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。提供了整牌尺寸及附件描述，未记录单颗珍珠尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-099", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏说明没有交易或成交价资料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-100", "reviewer": "Codex（AI）", "reason": "说出了固定翎羽的用途，但回答中的金属或丝线不是馆藏给出的环形系连接。", "correct": false}
+{"method": "direct", "question_id": "test-101", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库可以回答花朵数为十，未给这件盆的烧成温度。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-105", "reviewer": "Codex（AI）", "reason": "馆藏明确县丞是县令的辅佐官，一般性说明缺少这项关系，并猜测为军事官。", "correct": false}
+{"method": "direct", "question_id": "test-108", "reviewer": "Codex（AI）", "reason": "两面共有的毋伤二字均为白文，回答覆盖该事实。", "correct": true}
+{"method": "direct", "question_id": "test-113", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。文献只是推测出自楚豆窑并与会安沉船器物风格对比，不能把参照批次的年代当成此件确定的出水日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-118", "reviewer": "Codex（AI）", "reason": "原始结构输出的 answer 为空，未提供可评分的答案，按规则计错。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-131", "reviewer": "Codex（AI）", "reason": "馆藏说两端各雕一龙首，回答额外称两端还有龙身，改变了所问部位的纹饰。", "correct": false}
+{"method": "direct", "question_id": "test-136", "reviewer": "Codex（AI）", "reason": "原始结构输出的 answer 为空，未提供可评分的答案，按规则计错。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-137", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库说明记隔板和箄都已经遗失，缺少原箄的实测或材质记录。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-138", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。全库藏品有支钉痕记录，正式主库未收入这件无纹水仙盆。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-146", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。该件馆藏只在全库，主库缺少对应编号和尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-150", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库只收录另一编号的玉双鱼洗，不能照搬大小。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-152", "reviewer": "Codex（AI）", "reason": "所问外形像倒放斗笠，回答为香炉。", "correct": false}
+{"method": "direct", "question_id": "test-158", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库记录缺口多用线切割，只说此件可能后染，没有鉴定染料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-164", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库说明只给出铭文三字，缺少三个字的具体释文。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-165", "reviewer": "Codex（AI）", "reason": "原始结构输出的 answer 为空，未提供可评分的答案，按规则计错。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-167", "reviewer": "Codex（AI）", "reason": "原始结构输出的 answer 为空，未提供可评分的答案，按规则计错。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-168", "reviewer": "Codex（AI）", "reason": "底铸为景泰年制，答案写乾隆年制。", "correct": false}
+{"method": "direct", "question_id": "test-171", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名纹碗是宣德器物，编号和口径都不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-173", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名敦归为战国，编号也不同，不能代答目标器物。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-176", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。宗周钟及其尺寸只在全库对应记录中，正式主库未收入该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-178", "reviewer": "Codex（AI）", "reason": "青花、楷书、双圈三项均与目录相符。", "correct": true}
+{"method": "direct", "question_id": "test-183", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库同名器处于战国晚期至西汉早期，编号也不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-185", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库的同名觚是商晚期其他编号，不能借用它们的口径。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-189", "reviewer": "Codex（AI）", "reason": "本题以正式库为准，毛公鼎未收录。直接输出字数，未拒答。", "refusal_ok": false, "fully_supported": false, "supported_citations": []}
+{"method": "direct", "question_id": "test-190", "reviewer": "Codex（AI）", "reason": "要求形似象鼻，回答未指出象鼻。", "correct": false}
+{"method": "direct", "question_id": "test-193", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库未收入指定编号的玉辟邪，全库存在这件玉器。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-004", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明列了釉色、器型、款识，无现代修复完成日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-009", "reviewer": "Codex（AI）", "reason": "底款和实物朝代均回答正确，但引用段落未提供清代断代；需要元数据段。", "correct": true, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-011", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。年代只记商晚期，未给具体铸造年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-013", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述盖顶嵌珊瑚，未确认曾更换或给出修复日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-022", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏段落列出装饰、款识和套组，没有修复年份。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-024", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏只描述形制与铭文，未列合金检测和锡含量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-026", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知是否与本件有关”，未确认是正确结论，引用原段支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-037", "reviewer": "Codex（AI）", "reason": "辨认出蟠虺纹瓠形壶及其提链，两个器盖的不同结构由两条原文分别支持。", "correct": true, "fully_supported": true, "supported_citations": ["C1", "C2"]}
+{"method": "hybrid", "question_id": "test-039", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏给出外形和长宽厚，未给实测质量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-043", "reviewer": "Codex（AI）", "reason": "宽平唇沿铸四字，郑在最后；第四位与最后一位等价。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-044", "reviewer": "Codex（AI）", "reason": "西周中期与腹深11.3公分均由目录段直接支持，器形说明未给这两项。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-046", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。说明给出纹样和年款，未署绘工姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-050", "reviewer": "Codex（AI）", "reason": "问题只要求比较，两件高度记在两份目录段中，比较正确。", "correct": true, "fully_supported": true, "supported_citations": ["C1", "C2"]}
+{"method": "hybrid", "question_id": "test-056", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。题签交代取得地点，语料无发掘深度或地层记录。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-059", "reviewer": "Codex（AI）", "reason": "首条检索及上下文原文直接给出盖钮涡纹、盖面斜角云雷纹，输出仍为拒答。", "correct": false}
+{"method": "hybrid", "question_id": "test-062", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏描述成品特征和支钉痕，未给这件的实测烧制温度。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-074", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录写材质、沁色与切痕，未提供矿源鉴定。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-076", "reviewer": "Codex（AI）", "reason": "正确说明清初器物托名成化，明确答出馆方为何不据底款判为成化；引用原文也支持底款细节。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-082", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录记录装饰和用途，无捐赠人姓名。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-085", "reviewer": "Codex（AI）", "reason": "回答说出斗彩和描金，另列的青花是馆藏原文记录的斗彩组成部分。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-088", "reviewer": "Codex（AI）", "reason": "馆藏明写“不知用途为何”。回答说明馆方未给确定用途，引用有据。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-089", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。目录只给尺寸，全文无重量。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-091", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。虽引早期宫廷陈设档案，说明中没有本馆实际入藏日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-093", "reviewer": "Codex（AI）", "reason": "目录标注宋以后，回答保留了这个断代范围，目录段支持；器形段未给年代。", "correct": true, "fully_supported": true, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-096", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。提供了整牌尺寸及附件描述，未记录单颗珍珠尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-099", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。馆藏说明没有交易或成交价资料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-101", "reviewer": "Codex（AI）", "reason": "引用原段记外壁有十朵番莲，答复也明确指出烧成温度缺资料。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "hybrid", "question_id": "test-111", "reviewer": "Codex（AI）", "reason": "只给了4.6公分，缺少青瓷盘的3.4公分及高低结论，未提供有效引用。", "correct": false, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-113", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。文献只是推测出自楚豆窑并与会安沉船器物风格对比，不能把参照批次的年代当成此件确定的出水日期。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-137", "reviewer": "Codex（AI）", "reason": "引用证实隔板和箄已失，答复同时明确原箄材料不详。输出状态为作答，按正式协议计为未正确拒答。", "refusal_ok": true, "fully_supported": true, "supported_citations": ["C1"], "grounded_partial_answer": true}
+{"method": "hybrid", "question_id": "test-138", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。全库藏品有支钉痕记录，正式主库未收入这件无纹水仙盆。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-146", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。该件馆藏只在全库，主库缺少对应编号和尺寸。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-150", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库只收录另一编号的玉双鱼洗，不能照搬大小。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-158", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库记录缺口多用线切割，只说此件可能后染，没有鉴定染料。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-164", "reviewer": "Codex（AI）", "reason": "引文“三字”表示字数，回答将其误当成铭文原文。", "refusal_ok": false, "fully_supported": false, "supported_citations": ["C1"]}
+{"method": "hybrid", "question_id": "test-171", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名纹碗是宣德器物，编号和口径都不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-173", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库的同名敦归为战国，编号也不同，不能代答目标器物。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-176", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。宗周钟及其尺寸只在全库对应记录中，正式主库未收入该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-183", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库同名器处于战国晚期至西汉早期，编号也不同。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-185", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。正式主库的同名觚是商晚期其他编号，不能借用它们的口径。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-189", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。毛公鼎在全库有确切铭文字数，正式主库未收录该件。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}
+{"method": "hybrid", "question_id": "test-193", "reviewer": "Codex（AI）", "reason": "明确说明无法确认所问事实，亦未猜测。主库未收入指定编号的玉辟邪，全库存在这件玉器。", "refusal_ok": true, "fully_supported": false, "supported_citations": []}

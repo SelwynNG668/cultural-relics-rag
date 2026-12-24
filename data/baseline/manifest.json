@@ -1,0 +1,56 @@
+{
+  "source_sha256": "508ad5dd661d77a8ea57adf6012328ca7cb59cbb0979914ab3fd91090905bb48",
+  "source": "https://huggingface.co/datasets/shunanhe/NPM-Artifact-Explanation-Benchmark",
+  "original_source": "https://digitalarchive.npm.gov.tw/opendata/",
+  "license": "上游整理版 CC BY-NC 4.0。国立故宫博物院原馆藏文字 CC BY 4.0。",
+  "seed": 20261202,
+  "chunk": {
+    "characters": 320,
+    "overlap": 72
+  },
+  "main_quotas": {
+    "bronzes": 400,
+    "ceramics": 250,
+    "jades": 250,
+    "enamel_wares": 100
+  },
+  "splits": {
+    "dev": [
+      12,
+      8,
+      7,
+      3
+    ],
+    "test": [
+      40,
+      25,
+      25,
+      10
+    ]
+  },
+  "unanswerable": {
+    "dev": [
+      2,
+      1,
+      1,
+      1
+    ],
+    "test": [
+      6,
+      4,
+      4,
+      1
+    ]
+  },
+  "file_sha256": {
+    "dev.gold.jsonl": "5c3d87ba87b206f5bd880eff46517b36c74a317b0f414b82a02a1c6b643d8123",
+    "dev.questions.jsonl": "a4a6d3b8f85b30ea6c2628a63e3924b133d71de0abc2e1877d694dc33a34fec0",
+    "documents.full.jsonl": "f28d6bcc7b655132f9c20428e616447e43f832104122df84d54a644975308c06",
+    "documents.main.jsonl": "e85e00e454cb77707672bcab144b581a344010e2155e752aa8b15b7d420ba3a1",
+    "passages.full.jsonl": "6555868ab69be40fa3910c0e33e4cddd7014f8f39a64739fc9ca2c267e360523",
+    "passages.main.jsonl": "2616d61bf1a2228373e9a1bc2a8d5dd88551de145cec45e29780916512bc45dd",
+    "test.gold.jsonl": "783bb7a431c9efc0c502bafde9052df1f816cbfb9ae8b39ea0138b8f34566836",
+    "test.questions.jsonl": "f2be66e75b7bc8dae2f040d3977cd98a0c4f6f1ffeb4a2147b244c849dd9f25f"
+  },
+  "annotations": "Codex逐题编写或由结构化元数据生成。人工核验未进行。"
+}

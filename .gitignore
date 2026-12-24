@@ -1,0 +1,16 @@
+/.venv
+/.cache/
+/data/*
+!/data/baseline/
+/models
+/logs/
+/runs/
+/artifacts/
+__pycache__/
+*.pyc
+*.env
+
+*.pem
+*.key
+.env*
+.DS_Store

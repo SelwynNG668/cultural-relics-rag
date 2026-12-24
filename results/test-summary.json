@@ -1,0 +1,191 @@
+{
+  "split": "test",
+  "k": 8,
+  "scored": 800,
+  "flags": 95,
+  "codex_reviewed": 181,
+  "human_reviewed": 0,
+  "judge": "Qwen/Qwen2.5-7B-Instruct",
+  "methods": {
+    "direct": {
+      "n": 200,
+      "answerable": 170,
+      "unanswerable": 30,
+      "answer_accuracy": 0.023529411764705882,
+      "correct_refusal_rate": 0.9666666666666667,
+      "overall_success": 0.165,
+      "recall_at_k": null,
+      "mrr_at_k": null,
+      "citation_accuracy": null,
+      "evidence_support_rate": null,
+      "median_latency_ms": 737.645,
+      "p95_latency_ms": 1134.2864999999993,
+      "mean_retrieval_ms": 0.0,
+      "mean_generation_ms": 741.29435,
+      "format_errors": 5,
+      "runtime_errors": 0,
+      "low_confidence": 28,
+      "by_category": {
+        "bronzes": {
+          "n": 80,
+          "answerable": 68,
+          "answer_accuracy": 0.014705882352941176,
+          "refusal_rate": 0.9166666666666666
+        },
+        "ceramics": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.047619047619047616,
+          "refusal_rate": 1.0
+        },
+        "enamel_wares": {
+          "n": 20,
+          "answerable": 18,
+          "answer_accuracy": 0.05555555555555555,
+          "refusal_rate": 1.0
+        },
+        "jades": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.0,
+          "refusal_rate": 1.0
+        }
+      }
+    },
+    "bm25": {
+      "n": 200,
+      "answerable": 170,
+      "unanswerable": 30,
+      "answer_accuracy": 0.9705882352941176,
+      "correct_refusal_rate": 0.8666666666666667,
+      "overall_success": 0.955,
+      "recall_at_k": 0.9911764705882353,
+      "mrr_at_k": 0.8581932773109243,
+      "citation_accuracy": 0.8970588235294118,
+      "evidence_support_rate": 0.9651162790697675,
+      "median_latency_ms": 1197.935,
+      "p95_latency_ms": 1987.5649999999982,
+      "mean_retrieval_ms": 2.34195,
+      "mean_generation_ms": 1278.5061,
+      "format_errors": 0,
+      "runtime_errors": 0,
+      "low_confidence": 21,
+      "by_category": {
+        "bronzes": {
+          "n": 80,
+          "answerable": 68,
+          "answer_accuracy": 0.9558823529411765,
+          "refusal_rate": 0.8333333333333334
+        },
+        "ceramics": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.9761904761904762,
+          "refusal_rate": 0.75
+        },
+        "enamel_wares": {
+          "n": 20,
+          "answerable": 18,
+          "answer_accuracy": 1.0,
+          "refusal_rate": 1.0
+        },
+        "jades": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.9761904761904762,
+          "refusal_rate": 1.0
+        }
+      }
+    },
+    "dense": {
+      "n": 200,
+      "answerable": 170,
+      "unanswerable": 30,
+      "answer_accuracy": 0.9529411764705882,
+      "correct_refusal_rate": 0.8666666666666667,
+      "overall_success": 0.94,
+      "recall_at_k": 0.9852941176470589,
+      "mrr_at_k": 0.8740756302521009,
+      "citation_accuracy": 0.9137055837563451,
+      "evidence_support_rate": 0.9822485207100592,
+      "median_latency_ms": 1197.02,
+      "p95_latency_ms": 1979.9889999999998,
+      "mean_retrieval_ms": 13.58715,
+      "mean_generation_ms": 1247.5167,
+      "format_errors": 0,
+      "runtime_errors": 0,
+      "low_confidence": 23,
+      "by_category": {
+        "bronzes": {
+          "n": 80,
+          "answerable": 68,
+          "answer_accuracy": 0.9264705882352942,
+          "refusal_rate": 0.8333333333333334
+        },
+        "ceramics": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.9285714285714286,
+          "refusal_rate": 0.75
+        },
+        "enamel_wares": {
+          "n": 20,
+          "answerable": 18,
+          "answer_accuracy": 1.0,
+          "refusal_rate": 1.0
+        },
+        "jades": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 1.0,
+          "refusal_rate": 1.0
+        }
+      }
+    },
+    "hybrid": {
+      "n": 200,
+      "answerable": 170,
+      "unanswerable": 30,
+      "answer_accuracy": 0.9882352941176471,
+      "correct_refusal_rate": 0.9,
+      "overall_success": 0.975,
+      "recall_at_k": 0.9970588235294118,
+      "mrr_at_k": 0.8754901960784314,
+      "citation_accuracy": 0.93,
+      "evidence_support_rate": 0.9825581395348837,
+      "median_latency_ms": 1188.52,
+      "p95_latency_ms": 1900.1024999999981,
+      "mean_retrieval_ms": 14.60425,
+      "mean_generation_ms": 1247.2551,
+      "format_errors": 0,
+      "runtime_errors": 0,
+      "low_confidence": 16,
+      "by_category": {
+        "bronzes": {
+          "n": 80,
+          "answerable": 68,
+          "answer_accuracy": 0.9852941176470589,
+          "refusal_rate": 0.8333333333333334
+        },
+        "ceramics": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 0.9761904761904762,
+          "refusal_rate": 0.875
+        },
+        "enamel_wares": {
+          "n": 20,
+          "answerable": 18,
+          "answer_accuracy": 1.0,
+          "refusal_rate": 1.0
+        },
+        "jades": {
+          "n": 50,
+          "answerable": 42,
+          "answer_accuracy": 1.0,
+          "refusal_rate": 1.0
+        }
+      }
+    }
+  }
+}
